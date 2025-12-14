@@ -1,0 +1,23 @@
+{
+  "name": "youtube-script-writer-free",
+  "version": "2.0.0",
+  "description": "FREE YouTube Script Generator powered by Google Gemini AI - 40K-50K Characters",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve .",
+    "build": "echo 'No build required - Static files'"
+  },
+  "keywords": [
+    "youtube",
+    "script",
+    "generator",
+    "free",
+    "ai",
+    "gemini",
+    "google",
+    "content-creation",
+    "40k-characters"
+  ],
+  "author": "Shehzad Hussain",
+  "license": "MIT"
+}
